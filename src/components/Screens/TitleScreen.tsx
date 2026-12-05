@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Trophy, Play, RotateCcw, TrendingUp, BookOpen, Gamepad2 } from 'lucide-react';
+import { Trophy, Play, RotateCcw, TrendingUp, BookOpen, Gamepad2, Github } from 'lucide-react';
 import type { HighScoreEntry } from '../../types/game';
 import { HighScoresModal } from './HighScoresModal';
 import { formatCurrencyFull } from '../../utils/formatting';
@@ -185,6 +185,19 @@ export function TitleScreen({ scores, hasSave, unlockedGameCount, onNewGame, onC
           <HighScoresModal scores={scores} onClose={() => setShowAllScores(false)} />
         )}
       </div>
+      <footer className="flex-none flex justify-center py-1">
+        <a
+          href="https://github.com/jesstelford/token-wars"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Token Wars on GitHub"
+          title="Token Wars on GitHub"
+          className="p-1.5 transition-opacity hover:opacity-70 focus:outline-none focus-visible:ring-2"
+          style={{ color: 'var(--color-text-muted)', borderRadius: 'var(--radius-sm)' }}
+        >
+          <Github className="w-4 h-4" aria-hidden="true" />
+        </a>
+      </footer>
     </div>
   );
 }

@@ -106,3 +106,8 @@ A running record of design and implementation decisions, in rough chronological 
 **Decision:** A small `<footer>` holding only a GitHub icon link to the repository sits below the Feed in the main game view (`App.tsx`).
 
 **Rationale:** The app had no rendered footer (`ControlConsole.tsx` is unused), so a minimal footer was added to the game view rather than reviving the old console bar, which would have brought back Buy/Sell/Finance buttons.
+
+### Move the GitHub Link to the Title Screen
+**Decision:** The GitHub icon footer now sits at the bottom of the title screen (`TitleScreen.tsx`) and is removed from the main game view. This supersedes the placement above. The link, label, new-tab behaviour and muted icon style are unchanged; the top border and surface fill are dropped.
+
+**Rationale:** The captain asked for the link on the title screen, not the game screen. The title screen has no bottom bar, so the icon sits directly on the page background.

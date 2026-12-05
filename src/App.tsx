@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import { Github } from 'lucide-react';
 import { useGameState } from './hooks/useGameState';
 import { useKeyboardNav } from './hooks/useKeyboardNav';
 import { useGamepadInput } from './hooks/useGamepadInput';
@@ -377,23 +376,6 @@ export default function App() {
         </div>
 
         <EventLog events={displayState.event_log} />
-
-        <footer
-          className="flex-none flex justify-center py-1"
-          style={{ background: 'var(--color-bg-surface)', borderTop: '1px solid var(--color-border)' }}
-        >
-          <a
-            href="https://github.com/jesstelford/token-wars"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Token Wars on GitHub"
-            title="Token Wars on GitHub"
-            className="p-1.5 transition-opacity hover:opacity-70 focus:outline-none focus-visible:ring-2"
-            style={{ color: 'var(--color-text-muted)', borderRadius: 'var(--radius-sm)' }}
-          >
-            <Github className="w-4 h-4" aria-hidden="true" />
-          </a>
-        </footer>
 
         {!isTutorialActive && state.game_phase === 'encounter' && state.encounter_state && !pendingTheft && (
           <EncounterModal
