@@ -97,3 +97,12 @@ A running record of design and implementation decisions, in rough chronological 
 **Decision:** Both the title screen top-5 leaderboard and the full high scores modal display "Anon" wherever a name is empty or not set.
 
 **Rationale:** Blank name entries look like a bug. "Anon" is a convention familiar to users from online spaces and fits the game's internet-culture theme.
+
+---
+
+## Footer
+
+### GitHub Link in a Minimal Game-View Footer
+**Decision:** A small `<footer>` holding only a GitHub icon link to the repository sits below the Feed in the main game view (`App.tsx`).
+
+**Rationale:** The app had no rendered footer (`ControlConsole.tsx` is unused), so a minimal footer was added to the game view rather than reviving the old console bar, which would have brought back Buy/Sell/Finance buttons.
